@@ -166,6 +166,7 @@ header {
     border-radius: 0 0 4px 4px;
     background-color: white;
 }
+
 .top-bar {
     display: flex;
     align-items: center;
@@ -470,8 +471,8 @@ footer {
     }
 
     .sidebar h3,
-    .sidebar > button,
-    .sidebar > a {
+    .sidebar>button,
+    .sidebar>a {
         width: 100%;
     }
 
